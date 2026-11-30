@@ -1,15 +1,15 @@
 :root {
-  --fond: #f1f5f2;
+  --fond: #eceeef;
   --surface: #ffffff;
-  --encre: #1b2a24;
-  --encre-douce: #566660;
-  --vert: #1f5c4a;
-  --vert-fonce: #164437;
-  --vert-pale: #dfeae4;
+  --encre: #25282b;
+  --encre-douce: #61666b;
+  --vert: #d9480f;
+  --vert-fonce: #b83a08;
+  --vert-pale: #fdece3;
   --sur-vert: #ffffff;
   --safran: #b87a0c;
   --safran-pale: #fbf1dc;
-  --trait: #cfdad4;
+  --trait: #d5d8da;
   --danger: #a93a29;
   --danger-pale: #fbf0ee;
   --teinte-fond-l: 90%;
@@ -17,27 +17,7 @@
   --rayon: 8px;
   --police-texte: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --police-titre: Georgia, "Iowan Old Style", "Times New Roman", serif;
-  color-scheme: light dark;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --fond: #111915;
-    --surface: #1a2420;
-    --encre: #e8efeb;
-    --encre-douce: #a3b4ac;
-    --vert: #5fb596;
-    --vert-fonce: #8fd3b9;
-    --vert-pale: #243830;
-    --sur-vert: #0e1c16;
-    --safran: #e3a840;
-    --safran-pale: #33280f;
-    --trait: #2f4039;
-    --danger: #e58572;
-    --danger-pale: #2d1c18;
-    --teinte-fond-l: 22%;
-    --teinte-encre-l: 80%;
-  }
+  color-scheme: light;
 }
 
 *,
@@ -110,8 +90,8 @@ main.conteneur {
   color: var(--vert-fonce);
 }
 
-.logo svg {
-  color: var(--vert);
+.logo img {
+  display: block;
 }
 
 .fab {
@@ -444,8 +424,8 @@ textarea {
 .pastille {
   padding: 0.05rem 0.6rem;
   border-radius: 999px;
-  background: hsl(var(--h, 150) 40% var(--teinte-fond-l));
-  color: hsl(var(--h, 150) 40% var(--teinte-encre-l));
+  background: hsl(var(--h, 25) 40% var(--teinte-fond-l));
+  color: hsl(var(--h, 25) 40% var(--teinte-encre-l));
   font-weight: 600;
 }
 
@@ -993,7 +973,6 @@ textarea {
     background: var(--vert);
     color: var(--sur-vert);
     font-weight: 700;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
   }
 
   .fab span {
@@ -1142,13 +1121,7 @@ textarea {
   margin-left: 0;
 }
 .filtre-frigo.actif {
-  background: #2b7fb8;
-  border-color: #2b7fb8;
+  background: var(--vert);
+  border-color: var(--vert);
   color: #fff;
-}
-@media (prefers-color-scheme: dark) {
-  .frigo-oui {
-    color: var(--vert-pale);
-    background: rgba(255, 255, 255, 0.1);
-  }
 }
