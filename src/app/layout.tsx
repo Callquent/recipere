@@ -19,7 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="entete">
           <div className="conteneur entete-contenu">
             <Link href="/" className="logo">
-              <Image src="/logo.svg" alt="" width={26} height={26} priority />
+              <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/logo.svg`} alt="" width={26} height={26} priority />
               Recettes
             </Link>
             <Link href="/recettes/nouvelle" className="bouton bouton-principal entete-ajout">
