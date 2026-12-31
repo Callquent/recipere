@@ -1,5 +1,5 @@
-import RecetteForm from "@/components/RecetteForm";
-import { creerRecette } from "@/app/actions";
+import RecetteForm from "@/components/recettes/RecetteForm";
+import { creerRecette } from "@/lib/actions/recettes";
 
 export default function NouvelleRecette() {
   return (

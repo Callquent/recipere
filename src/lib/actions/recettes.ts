@@ -2,7 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 
 function entier(valeur: FormDataEntryValue | null, defaut = 0): number {
   const n = parseInt(String(valeur ?? ""), 10);

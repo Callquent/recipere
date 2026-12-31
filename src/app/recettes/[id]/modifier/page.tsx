@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
-import { prisma } from "@/lib/prisma";
-import { modifierRecette } from "@/app/actions";
-import RecetteForm from "@/components/RecetteForm";
+import { prisma } from "@/lib/db";
+import { modifierRecette } from "@/lib/actions/recettes";
+import RecetteForm from "@/components/recettes/RecetteForm";
 
 export const dynamic = "force-dynamic";
 

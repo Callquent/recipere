@@ -2,3 +2,8 @@ node_modules
 .next
 *.db
 *.db-journal
+*.tsbuildinfo
+next-env.d.ts
+.env
+src/generated/
+data/

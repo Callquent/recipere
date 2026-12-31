@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 import { chercher, lireFrigo } from "@/lib/frigo";
 import { formaterDuree, lireEtapes } from "@/lib/constants";
-import { basculerFavori, supprimerRecette } from "@/app/actions";
-import Portions from "@/components/Portions";
-import Etapes from "@/components/Etapes";
-import Niveau from "@/components/Niveau";
-import BoutonImprimer from "@/components/BoutonImprimer";
-import BoutonSupprimer from "@/components/BoutonSupprimer";
+import { basculerFavori, supprimerRecette } from "@/lib/actions/recettes";
+import Portions from "@/components/recettes/Portions";
+import Etapes from "@/components/recettes/Etapes";
+import Niveau from "@/components/recettes/Niveau";
+import BoutonImprimer from "@/components/ui/BoutonImprimer";
+import BoutonSupprimer from "@/components/ui/BoutonSupprimer";
 
 export const dynamic = "force-dynamic";
 

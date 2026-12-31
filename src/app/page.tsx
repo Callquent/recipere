@@ -1,10 +1,10 @@
 import { Suspense } from "react";
 import Link from "next/link";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 import { chercher, lireFrigo } from "@/lib/frigo";
 import { CATEGORIES, TEINTES, TRIS, formaterDuree } from "@/lib/constants";
-import Recherche from "@/components/Recherche";
-import Niveau from "@/components/Niveau";
+import Recherche from "@/components/recettes/Recherche";
+import Niveau from "@/components/recettes/Niveau";
 
 export const dynamic = "force-dynamic";
 
